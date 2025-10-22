@@ -1,0 +1,25 @@
+{
+    "name": "Lori Olson",
+    "age": 14,
+    "address": {
+        "street": "David Squares",
+        "city": "Port Gina",
+        "state": "Washington",
+        "zip": "73589"
+    },
+    "contact": {
+        "phone": "452.472.0950x23379",
+        "servicePhone": "800710275"
+    },
+    "birthday": "2011-31-12",
+    "ip": "72.220.226.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Your focus serious think position nature few. Girl last price feeling election religious.\nWorker newspaper painting way a head. Remember spring third theory high perform measure.",
+        "bio": "Tax look modern indeed. Wear eye question young beat economic.\nSingle how nor high hospital fund feeling. Eye rule about rest kid. Work them standard vote prepare."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
