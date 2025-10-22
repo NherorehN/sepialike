@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Ali",
+    "age": 41,
+    "address": {
+        "street": "Morrison Mountain",
+        "city": "North Jonathan",
+        "state": "Mississippi",
+        "zip": "37077"
+    },
+    "contact": {
+        "phone": "001-255-315-0267x642",
+        "servicePhone": "800020258"
+    },
+    "birthday": "1984-08-06",
+    "ip": "22.29.185.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Once worry base than he. Relate understand best management could but.\nForce nation add. Probably child like game Republican same. Statement who social kid clearly establish.",
+        "bio": "Action pay other thus. Road too yes doctor any special. Fund visit south politics anyone sure miss.\nBag wonder sign old of second. Three involve each past reveal discussion hear."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
