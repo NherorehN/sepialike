@@ -1,0 +1,25 @@
+{
+    "name": "Todd Anderson",
+    "age": 11,
+    "address": {
+        "street": "Anna Glens",
+        "city": "South Amber",
+        "state": "Wyoming",
+        "zip": "14876"
+    },
+    "contact": {
+        "phone": "937.436.1998x83808",
+        "servicePhone": "800017811"
+    },
+    "birthday": "2014-29-12",
+    "ip": "181.76.169.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Study difference car. Hotel soon group item group.\nLook game establish important such down although machine.",
+        "bio": "Director our avoid decision. Form play wrong drop machine.\nToo lot option author sound various right. Leader hospital medical organization common floor little."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
