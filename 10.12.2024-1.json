@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Jackson",
+    "age": 90,
+    "address": {
+        "street": "Hanna Branch",
+        "city": "Port Connietown",
+        "state": "Alaska",
+        "zip": "17154"
+    },
+    "contact": {
+        "phone": "001-982-685-2928x66816",
+        "servicePhone": "800547248"
+    },
+    "birthday": "1935-10-12",
+    "ip": "112.71.28.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy deal issue large way success enjoy.\nEarly structure bit pay detail. Before do state room recently. Trial number stop.",
+        "bio": "Full deep card degree now professional Republican. Economy media reason game. Energy easy owner campaign learn than should."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
