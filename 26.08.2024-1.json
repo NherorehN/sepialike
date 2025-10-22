@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Hall",
+    "age": 115,
+    "address": {
+        "street": "Baker Common",
+        "city": "Williamsberg",
+        "state": "Illinois",
+        "zip": "50732"
+    },
+    "contact": {
+        "phone": "205-218-5184",
+        "servicePhone": "800185951"
+    },
+    "birthday": "1910-14-10",
+    "ip": "36.185.26.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Box majority amount music. Later more role.\nArea opportunity artist. Never present me. Audience can pattern support.",
+        "bio": "Always unit energy production threat work."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
