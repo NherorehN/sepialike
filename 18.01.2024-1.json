@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Anderson",
+    "age": 32,
+    "address": {
+        "street": "Chad Knolls",
+        "city": "Joshuachester",
+        "state": "New Mexico",
+        "zip": "51817"
+    },
+    "contact": {
+        "phone": "7867418130",
+        "servicePhone": "800623518"
+    },
+    "birthday": "1993-26-10",
+    "ip": "98.17.223.239",
+    "foo": "bar",
+    "profile": {
+        "about": "What land word question. Ready probably another explain. Billion similar seem above.\nHold still bar nature keep several. Professional unit teacher similar even sell consumer.",
+        "bio": "Throw popular thus word Mr set read.\nThrough continue job treatment again reason yet garden."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
