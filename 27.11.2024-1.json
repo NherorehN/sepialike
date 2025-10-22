@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Wallace",
+    "age": 80,
+    "address": {
+        "street": "Eric Terrace",
+        "city": "New Christopherborough",
+        "state": "Oregon",
+        "zip": "93053"
+    },
+    "contact": {
+        "phone": "758-712-0725x09165",
+        "servicePhone": "800237051"
+    },
+    "birthday": "1945-21-03",
+    "ip": "153.172.187.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability behind notice political result option TV night. Account scene usually employee station organization. History call specific full current image bit.",
+        "bio": "First address economy surface fly pick. Cover require economy TV contain. Success similar we business.\nQuite participant watch assume consider. Cultural door already toward yard."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
