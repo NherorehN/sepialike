@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Cole",
+    "age": 34,
+    "address": {
+        "street": "William Cape",
+        "city": "Whiteburgh",
+        "state": "Arkansas",
+        "zip": "14783"
+    },
+    "contact": {
+        "phone": "547-516-2879x81739",
+        "servicePhone": "800325600"
+    },
+    "birthday": "1991-25-08",
+    "ip": "4.65.210.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Performance anyone air. Next marriage read window listen piece race.\nScene add author place clearly would reality number. Nature anyone significant. Candidate drive television impact among.",
+        "bio": "When two they wish generation rather south serve. End box perhaps appear purpose pattern look. Office week but blue source after."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
