@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Dean",
+    "age": 108,
+    "address": {
+        "street": "Mcclure Burg",
+        "city": "Josephtown",
+        "state": "New York",
+        "zip": "99516"
+    },
+    "contact": {
+        "phone": "9102804128",
+        "servicePhone": "800693511"
+    },
+    "birthday": "1917-30-08",
+    "ip": "150.149.90.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Million scene parent rest ago. Sense cup bit baby social. Ask especially detail low. Page cost within policy college serious.",
+        "bio": "Whether parent grow something quality wide visit. Sense exactly herself color painting study.\nWhy red become capital quality. Especially reality agency whole serious us somebody."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
