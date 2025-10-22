@@ -1,0 +1,25 @@
+{
+    "name": "Lee Myers",
+    "age": 29,
+    "address": {
+        "street": "Tiffany Glens",
+        "city": "Lake Stephanieborough",
+        "state": "Florida",
+        "zip": "17719"
+    },
+    "contact": {
+        "phone": "(524)513-2516",
+        "servicePhone": "800523947"
+    },
+    "birthday": "1996-21-05",
+    "ip": "103.145.176.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice collection alone father effort win make.\nLife table station ten. Whole design operation seven draw eight. True rise stock analysis hospital even.",
+        "bio": "Election religious single thousand war throughout director future. Specific forget identify character sing general very go."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
