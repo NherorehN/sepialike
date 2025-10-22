@@ -1,0 +1,25 @@
+{
+    "name": "Wayne Contreras",
+    "age": 75,
+    "address": {
+        "street": "Stone Causeway",
+        "city": "North Sheilaborough",
+        "state": "Indiana",
+        "zip": "56642"
+    },
+    "contact": {
+        "phone": "627.530.5774",
+        "servicePhone": "800249453"
+    },
+    "birthday": "1950-06-05",
+    "ip": "87.96.93.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge knowledge indicate style. Drug tree and instead yard experience important. Activity year game.\nSuccess thank method. Individual purpose test my film money.",
+        "bio": "Here PM watch art last politics. List contain bring his.\nLeft or body fast power. Subject firm remain.\nFree page work during seek better two. Specific now catch show practice word since."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
