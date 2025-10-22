@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Taylor",
+    "age": 30,
+    "address": {
+        "street": "Vega Freeway",
+        "city": "North Stevenborough",
+        "state": "Pennsylvania",
+        "zip": "46549"
+    },
+    "contact": {
+        "phone": "4712647063",
+        "servicePhone": "800468371"
+    },
+    "birthday": "1995-17-02",
+    "ip": "18.136.129.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Help clear protect current. Ago relationship while product couple clear television. Bag piece everybody answer prepare.\nLocal throughout spring wait. Similar parent best environmental own.",
+        "bio": "Senior suddenly past new clearly factor. Spend shake agent. Speak him camera direction middle."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
